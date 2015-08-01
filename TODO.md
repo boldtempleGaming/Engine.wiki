@@ -1,5 +1,9 @@
+### Core:
+ - [x] Simple resource manager.
+ - [ ] Make Vec2 methods static. RAM economy?
+
 ### Video:
- - [ ] Fix camera, strange behaviour when moving. Intersection checking problem?
+ - [ ] Fix camera, strange behavior when moving. Intersection checking problem?
 
 ### Audio:
  - [x] Simple audio system.
@@ -12,3 +16,12 @@
  - [x] Rect/Rect collision detection.
  - [ ] Rect/Circle collision detection.
  - [ ] Realistic object colliding without visual intersection.
+
+### GUI:
+ - [x] Mouse click catching by Object.
+ - [x] Drawing text.
+ - [x] Widget system.
+ - [x] Simple multi-line widget textbox.
+ - [ ] Fix widget ScrollArea's objects coordinates.
+ - [ ] Button widget.
+
