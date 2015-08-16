@@ -1,6 +1,9 @@
 ### Core:
  - [x] Simple resource manager.
  - [ ] Make Vec2 methods static. RAM economy?
+ - [ ] Fast SIN
+ - [ ] Fast COS
+ - [ ] Fast Random Number generation
 
 ### Video:
  - [x] Fix camera, strange behavior when moving. Intersection checking problem?
