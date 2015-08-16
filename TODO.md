@@ -10,7 +10,7 @@
  - [ ] Panning. Is it needed?
 
 ### Collision system:
- - [ ] Implement AABB collision system.
+ - [x] Implement AABB collision system.
  - [x] Rect collider.
  - [ ] Circle collider.
  - [x] Rect/Rect collision detection.
