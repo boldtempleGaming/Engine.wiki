@@ -3,7 +3,7 @@
  - [ ] Make Vec2 methods static. RAM economy?
 
 ### Video:
- - [ ] Fix camera, strange behavior when moving. Intersection checking problem?
+ - [x] Fix camera, strange behavior when moving. Intersection checking problem?
 
 ### Audio:
  - [x] Simple audio system.
