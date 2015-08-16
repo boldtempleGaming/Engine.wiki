@@ -15,7 +15,7 @@
  - [ ] Circle collider.
  - [x] Rect/Rect collision detection.
  - [ ] Rect/Circle collision detection.
- - [ ] Realistic object colliding without visual intersection.
+ - [x] Realistic object colliding without visual intersection.
 
 ### GUI:
  - [x] Mouse click catching by Object.
