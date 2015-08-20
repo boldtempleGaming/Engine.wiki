@@ -26,5 +26,5 @@
  - [x] Widget system.
  - [x] Simple multi-line widget textbox.
  - [ ] Fix widget ScrollArea's objects coordinates.
- - [ ] Button widget.
+ - [x] Button widget.
 
