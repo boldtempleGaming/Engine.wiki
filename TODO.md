@@ -21,6 +21,7 @@
  - [x] Realistic object colliding without visual intersection.
 
 ### GUI:
+ - [ ] Design Complete User Interface.
  - [x] Mouse click catching by Object.
  - [x] Drawing text.
  - [x] Widget system.
