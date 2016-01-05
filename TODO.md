@@ -1,31 +1,33 @@
 ### Core:
- - [x] Simple resource manager.
+ - [ ] Hardware information storing.
+ - [ ] Implement listener pattern.
+ - [ ] Gamepad support.
  - [ ] Make Vec2 methods static. RAM economy?
- - [ ] Fast SIN
- - [ ] Fast COS
- - [ ] Fast Random Number generation
+ - [ ] Fast math(sin, cos, rnd, etc.).
+ - [ ] Implement Object's DeleteLater() method.
+ - [ ] Add static methods to Timer class(get current time, etc.).
+ - [ ] Static timers pool. Is needed?
+ - [ ] Redo mouse interface.
+ - [ ] Implement scene manager.
+ - [ ] Implement configuration manager.
+ - [ ] Integrate xml parser (TinyXML).
+ - [ ] Caching resources by config.
+ - [ ] Load resources in separated thread. Is needed?
 
 ### Video:
- - [x] Fix camera, strange behavior when moving. Intersection checking problem?
-
+ - [ ] Handling window events.
+ 
 ### Audio:
- - [x] Simple audio system.
  - [ ] Panning. Is it needed?
+ - [ ] Fading.
+ - [ ] Audio player interface.
 
-### Collision system:
- - [x] Implement AABB collision system.
- - [x] Rect collider.
- - [ ] Circle collider.
- - [x] Rect/Rect collision detection.
- - [ ] Rect/Circle collision detection.
- - [x] Realistic object colliding without visual intersection.
+### Physics:
+ - [ ] Box2d integration.
 
 ### GUI:
  - [ ] Design Complete User Interface.
- - [x] Mouse click catching by Object.
- - [x] Drawing text.
- - [x] Widget system.
- - [x] Simple multi-line widget textbox.
- - [ ] Fix widget ScrollArea's objects coordinates.
- - [x] Button widget.
+ - [ ] Fix widget ScrollArea's object coordinates.
+ - [ ] Debug and test CheckBox widget.
+ - [ ] Implement ProgressBar.
 
