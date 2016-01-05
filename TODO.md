@@ -3,6 +3,7 @@
  - [ ] Implement listener pattern.
  - [ ] Gamepad support.
  - [ ] Make Vec2 methods static. RAM economy?
+ - [ ] Vec2 class refactoring and optimization is needed.
  - [ ] Fast math(sin, cos, rnd, etc.).
  - [ ] Implement Object's DeleteLater() method.
  - [ ] Add static methods to Timer class(get current time, etc.).
