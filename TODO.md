@@ -1,4 +1,5 @@
 ### Core:
+ - [ ] Add more Debug messages! For every bad situation. Hiding them too.
  - [ ] Hardware information storing.
  - [ ] Implement listener pattern.
  - [ ] Gamepad support.
