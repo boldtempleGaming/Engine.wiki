@@ -1,3 +1,8 @@
+### Other:
+ - [ ] Optimize CMake building code.
+ - [ ] Refactor Windows build section.
+ - [ ] Add OSX building code.
+
 ### Core:
  - [ ] Add more Debug messages! For every bad situation. Hiding them too.
  - [ ] Hardware information storing.
