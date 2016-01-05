@@ -1,4 +1,4 @@
-### Other:
+### Project build system:
  - [ ] Optimize CMake building code.
  - [ ] Refactor Windows build section.
  - [ ] Add OSX building code.
