@@ -8,8 +8,8 @@
  - [ ] Hardware information storing.
  - [ ] Implement listener pattern.
  - [ ] Gamepad support.
- - [ ] Make Vec2 methods static. RAM economy?
- - [ ] Vec2 class refactoring and optimization is needed.
+ - [x] Vec2 methods inlined //Make Vec2 methods static. RAM economy?
+ - [x] Vec2 class refactoring and optimization is needed.
  - [ ] Fast math(sin, cos, rnd, etc.).
  - [ ] Implement Object's DeleteLater() method.
  - [x] Timer methods inlined //Add static methods to Timer class(get current time, etc.).
@@ -17,7 +17,7 @@
  - [x] Redo mouse interface.
  - [ ] Implement scene manager.
  - [ ] Implement configuration manager.
- - [ ] Integrate xml parser (TinyXML).
+ - [ ] Integrate xml parser (TinyXML2).
  - [ ] Caching resources by config.
  - [ ] Load resources in separated thread. Is needed?
 
