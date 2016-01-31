@@ -12,9 +12,9 @@
  - [ ] Vec2 class refactoring and optimization is needed.
  - [ ] Fast math(sin, cos, rnd, etc.).
  - [ ] Implement Object's DeleteLater() method.
- - [ ] Add static methods to Timer class(get current time, etc.).
+ - [x] Timer methods inlined //Add static methods to Timer class(get current time, etc.).
  - [ ] Static timers pool. Is needed?
- - [ ] Redo mouse interface.
+ - [x] Redo mouse interface.
  - [ ] Implement scene manager.
  - [ ] Implement configuration manager.
  - [ ] Integrate xml parser (TinyXML).
