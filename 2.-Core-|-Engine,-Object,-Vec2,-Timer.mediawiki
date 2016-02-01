@@ -1,0 +1,29 @@
+== Engine Class == 
+<br> 
+Header: <code>#include <Engine.h></code>
+==== Public Functions ====
+{|
+| :
+| '''Engine'''()
+|-
+|
+| '''SetVideo'''(int w, int h, bool full_screen, std::string win_title)
+|-
+|
+|'''Start'''()
+|-
+|
+|'''Stop'''()
+|-
+|Object*
+|'''GetRootAtLayer'''(unsigned int layer)
+|-
+|
+|'''AddLayer'''()
+|-
+|
+|'''SetGameSpeed'''(int ms)
+|-
+|int
+|'''GetGameSpeed'''()
+|}
