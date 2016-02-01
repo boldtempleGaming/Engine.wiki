@@ -1,5 +1,3 @@
-===Engine API===
-
 {|
 ! scope="col"|Framework
 | [//github.com/boldtempleGaming/Engine/wiki/Engine Engine]
