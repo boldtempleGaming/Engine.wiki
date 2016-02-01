@@ -27,3 +27,56 @@ Header: <code>#include <Engine.h></code>
 |int
 |'''GetGameSpeed'''()
 |}
+
+=== Member Function Documentation ===
+
+====Engine()====
+----
+Constructs Engine object. Do nothing :)
+<br>
+<br>
+
+====SetVideo(int w, int h, bool full_screen, std::string win_title)====
+----
+Sets window screen size with '''w''' width and '''h''' hight in pixels.<br>
+If '''full_screen''' is true, window sets to full screen mode, else sets to windowed mode. <br>
+'''win_title''' defines window tittle label.
+<br>
+<br>
+
+====Start()====
+----
+Initialize all subsystems and starts game loop.
+<br>
+<br>
+
+====Stop()====
+----
+Stops engine's game loop.
+<br>
+<br>
+
+====Object* GetRootAtLayer(unsigned int layer)====
+----
+Returns pointer to root object at existing layer. If layer is not exists, returns null pointer.<br>
+You must to create first layer by yourself using '''AddLayer'''().
+<br>
+<br>
+
+====AddLayer()====
+----
+Creates new layer.
+<br>
+<br>
+
+====SetGameSpeed(int ms)====
+----
+Sets count of ms needed to spend per update.
+<br>
+<br>
+
+====int GetGameSpeed()====
+----
+Returns current count of ms per update.
+<br>
+<br>
