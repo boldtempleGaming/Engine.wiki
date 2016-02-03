@@ -11,10 +11,10 @@
 * Resource manager
 
 ## Supported formats
-###Image
+###Images
 With alpha channels too:<br>
 BMP, CUR, GIF, ICO, **JPG**, LBM, PCX, **PNG**, PNM,  TGA, TIF, XCF, XPM, XV
-###Audio
+###Sounds
 Enabled by default:<br>
 **OGG**, **MP3**<br>
 
