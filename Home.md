@@ -19,3 +19,5 @@ Enabled by default:<br>
 **OGG**, **MP3**<br>
 
 See more available formats at SDL2_mixer lib docs.
+###Fonts
+True Type Fonts (**TTF**) with anti-aliasing.
