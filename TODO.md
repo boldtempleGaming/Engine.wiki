@@ -21,6 +21,9 @@
  - [ ] Caching resources by config.
  - [ ] Load resources in separated thread. Is needed?
 
+### Input:
+ - [ ] Mouse/Keyboard button up and down callbacks.
+
 ### Video:
  - [ ] Particle system.
  - [ ] Handling window events.
