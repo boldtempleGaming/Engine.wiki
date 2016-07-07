@@ -29,7 +29,7 @@
  - [ ] Handling window events.
  
 ### Audio:
- - [ ] Panning. Is it needed?
+ - [x] Panning.
  - [ ] Fading.
  - [ ] Audio player interface(volume changing, track storing, etc.).
  - [ ] Simplest effects.
