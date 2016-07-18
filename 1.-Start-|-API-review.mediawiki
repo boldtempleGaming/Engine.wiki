@@ -5,8 +5,8 @@
 |-
 ! scope="col"| Core
 | [//github.com/boldtempleGaming/Engine/wiki/Object Object]
-| Audio
-| Resources
+| [//github.com/boldtempleGaming/Engine/wiki/Audio Audio]
+| [//github.com/boldtempleGaming/Engine/wiki/Resources Resources]
 | Timer
 | Vec2
 | FPScounter
@@ -18,7 +18,7 @@
 | Surface
 !colspan="2"|
 |-
-! scope="col"| IO
+! scope="col"| I/O
 | Mouse
 | Keyboard
 !colspan="4"|
