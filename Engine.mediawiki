@@ -4,7 +4,7 @@ Header: <code>#include <Engine.h></code>
 ==== Public Functions ====
 {|
 | :
-| '''Engine'''()
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#engine Engine]
 |-
 |
 | '''SetVideo'''(int w, int h, bool full_screen, std::string win_title)
