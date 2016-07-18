@@ -10,22 +10,22 @@ Header: <code>#include <Engine.h></code>
 | [//github.com/boldtempleGaming/Engine/wiki/Engine#setvideoint-w-int-h-bool-full_screen-stdstring-win_title SetVideo(int w, int h, bool full_screen, std::string win_title)]
 |-
 |
-|'''Start'''()
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#start Start()]
 |-
 |
-|'''Stop'''()
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#stop Stop()]
 |-
 |Object*
-|'''GetRootAtLayer'''(unsigned int layer)
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#object-getrootatlayerunsigned-int-layer GetRootAtLayer(unsigned int layer)]
 |-
 |
-|'''AddLayer'''()
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#addlayer AddLayer()]
 |-
 |
-|'''SetGameSpeed'''(int ms)
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#setgamespeedint-ms SetGameSpeed(int ms)]
 |-
 |int
-|'''GetGameSpeed'''()
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#getgamespeed GetGameSpeed()]
 |}
 
 === Member Function Documentation ===
