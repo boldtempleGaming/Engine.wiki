@@ -4,7 +4,7 @@
 !colspan="6"|
 |-
 ! scope="col"| Core
-| Object
+| [//github.com/boldtempleGaming/Engine/wiki/Object Object]
 | Audio
 | Resources
 | Timer
