@@ -15,7 +15,7 @@ Header: <code>#include <Engine.h></code>
 |
 | [//github.com/boldtempleGaming/Engine/wiki/Engine#stop Stop()]
 |-
-|Object*
+|[https://github.com/boldtempleGaming/Engine/wiki/Object Object]*
 | [//github.com/boldtempleGaming/Engine/wiki/Engine#object-getrootatlayerunsigned-int-layer GetRootAtLayer(unsigned int layer)]
 |-
 |
@@ -58,7 +58,7 @@ Stops engine's game loop.
 
 ====Object* GetRootAtLayer(unsigned int layer)====
 ----
-Returns pointer to root object at existing layer. If layer is not exists, returns null pointer.<br>
+Returns pointer to root [https://github.com/boldtempleGaming/Engine/wiki/Object Object] at existing layer. If layer is not exists, returns null pointer.<br>
 You must to create first layer by yourself using '''AddLayer'''().
 <br>
 <br>
