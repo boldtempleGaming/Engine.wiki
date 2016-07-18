@@ -7,7 +7,7 @@ Header: <code>#include <Engine.h></code>
 | [//github.com/boldtempleGaming/Engine/wiki/Engine#engine Engine]
 |-
 |
-| '''SetVideo'''(int w, int h, bool full_screen, std::string win_title)
+| [//github.com/boldtempleGaming/Engine/wiki/Engine#setvideoint-w-int-h-bool-full_screen-stdstring-win_title SetVideo(int w, int h, bool full_screen, std::string win_title)]
 |-
 |
 |'''Start'''()
