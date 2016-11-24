@@ -1,6 +1,6 @@
 ### Project build system:
- - [ ] Optimize CMake building code.
- - [ ] Refactor Windows build section.
+ - [x] Optimize CMake building code.
+ - [x] Refactor Windows build section.
  - [ ] Add OSX building code.
 
 ### Core:
@@ -11,7 +11,7 @@
  - [x] Vec2 methods inlined //Make Vec2 methods static. RAM economy?
  - [x] Vec2 class refactoring and optimization is needed.
  - [ ] Fast math(sin, cos, rnd, etc.).
- - [ ] Implement Object's DeleteLater() method.
+ - [x] Implement Object's DeleteLater() method.
  - [x] Timer methods inlined //Add static methods to Timer class(get current time, etc.).
  - [ ] Static timers pool. Is needed?
  - [x] Redo mouse interface.
