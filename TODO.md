@@ -13,11 +13,10 @@
  - [ ] Fast math(sin, cos, rnd, etc.).
  - [x] Implement Object's DeleteLater() method.
  - [x] Timer methods inlined //Add static methods to Timer class(get current time, etc.).
- - [ ] Static timers pool. Is needed?
  - [x] Redo mouse interface.
  - [ ] Implement scene manager.
  - [ ] Implement configuration manager.
- - [ ] Integrate xml parser (TinyXML2).
+ - [ ] Integrate xml or json parser (TinyXML2).
  - [ ] Caching resources by config.
  - [ ] Load resources in separated thread. Is needed?
 
@@ -30,8 +29,8 @@
  
 ### Audio:
  - [x] Panning.
- - [ ] Fading.
- - [ ] Audio player interface(volume changing, track storing, etc.).
+ - [x] Fading.
+ - [x] Audio player interface(volume changing, track storing, etc.).
  - [ ] Simplest effects.
 
 ### Physics:
