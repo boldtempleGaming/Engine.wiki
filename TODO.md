@@ -16,16 +16,16 @@
  - [x] Redo mouse interface.
  - [ ] Implement scene manager.
  - [ ] Implement configuration manager.
- - [ ] Integrate xml or json parser (TinyXML2).
+ - [x] Integrate xml or json parser (TinyXML2).
  - [ ] Caching resources by config.
  - [ ] Load resources in separated thread. Is needed?
 
 ### Input:
- - [ ] Mouse/Keyboard button up and down callbacks.
+ - [x] Mouse/Keyboard button up and down callbacks.
 
 ### Video:
  - [ ] Particle system.
- - [ ] Handling window events.
+ - [x] Handling window events.
  
 ### Audio:
  - [x] Panning.
@@ -40,5 +40,5 @@
  - [ ] Design Complete User Interface.
  - [ ] Fix widget ScrollArea's object coordinates.
  - [ ] Debug and test CheckBox widget.
- - [ ] Implement ProgressBar.
+ - [x] Implement ProgressBar.
 
