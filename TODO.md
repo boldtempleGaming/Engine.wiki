@@ -1,6 +1,4 @@
 ### Project build system:
- - [x] Optimize CMake building code.
- - [x] Refactor Windows build section.
  - [ ] Add OSX building code.
 
 ### Core:
@@ -8,29 +6,18 @@
  - [ ] Hardware information storing.
  - [ ] Implement listener pattern.
  - [ ] Gamepad support.
- - [x] Vec2 methods inlined //Make Vec2 methods static. RAM economy?
- - [x] Vec2 class refactoring and optimization is needed.
  - [ ] Fast math(sin, cos, rnd, etc.).
- - [x] Implement Object's DeleteLater() method.
- - [x] Timer methods inlined //Add static methods to Timer class(get current time, etc.).
- - [x] Redo mouse interface.
  - [ ] Implement scene manager.
  - [ ] Implement configuration manager.
- - [x] Integrate xml or json parser (TinyXML2).
  - [ ] Caching resources by config.
  - [ ] Load resources in separated thread. Is needed?
 
 ### Input:
- - [x] Mouse/Keyboard button up and down callbacks.
 
 ### Video:
  - [ ] Particle system.
- - [x] Handling window events.
  
 ### Audio:
- - [x] Panning.
- - [x] Fading.
- - [x] Audio player interface(volume changing, track storing, etc.).
  - [ ] Simplest effects.
 
 ### Physics:
@@ -40,5 +27,4 @@
  - [ ] Design Complete User Interface.
  - [ ] Fix widget ScrollArea's object coordinates.
  - [ ] Debug and test CheckBox widget.
- - [x] Implement ProgressBar.
 
